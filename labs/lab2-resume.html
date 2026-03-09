@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Yasmin Tejano</title>
+    <style>
+        body {
+            background: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .resume {
+            width: 900px;
+            margin: 30px auto;
+            background: white;
+            border: 2px solid #f4b6c2;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            gap: 50px;               
+            padding: 30px;
+        }
+
+        .header div:first-child {
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 38px;
+            color: #333;
+        }
+
+        .role {
+            display: inline-block;
+            background: #f4b6c2;
+            color: white;
+            padding: 6px 15px;
+            margin-top: 8px;
+            font-size: 14px;
+            border-radius: 20px;
+        }
+
+        /* PHOTO */
+        .photo img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 6px solid #f4b6c2;
+            object-fit: cover;
+        }
+
+        /* PINK SECTION */
+        .pink-section {
+            background: #fde4ea;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .pink-section h2 {
+            margin-top: 0;
+            color: #d86f8c;
+        }
+
+        .pink-section p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* CONTENT */
+        .content {
+            display: flex;
+            padding: 30px;
+        }
+
+        .left, .right {
+            width: 50%;
+        }
+
+        .left {
+            padding-right: 20px;
+            border-right: 2px solid #f4b6c2;
+        }
+
+        .right {
+            padding-left: 20px;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #d86f8c;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        /* Add responsiveness */
+        @media (max-width: 950px) {
+            .resume {
+                width: 95%;
+                margin: 20px auto;
+            }
+            
+            .header {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .content {
+                flex-direction: column;
+            }
+            
+            .left, .right {
+                width: 100%;
+            }
+            
+            .left {
+                border-right: none;
+                border-bottom: 2px solid #f4b6c2;
+                padding-right: 0;
+                padding-bottom: 20px;
+                margin-bottom: 20px;
+            }
+            
+            .right {
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <!-- HEADER -->
+        <div class="header">
+            <div>
+                <h1>Yasmin Tejano</h1>
+                <span class="role">BSIT Student</span>
+            </div>
+            <div class="photo">
+                 <img src="../assets/images/yasmin-profile.jpg" alt="Yasmin Tejano Profile Picture">
+            </div>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="pink-section">
+            <h2>PROFILE</h2>
+            <p>
+                I am a second-year BSIT student. I am willing to learn and improve my skills.
+                I work well with others and always do my best in every task.
+            </p>
+            <p>
+                <strong>Email:</strong> tejano.yasmin14@email.com <br>
+                <strong>Phone:</strong> 09978231320
+            </p>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+            <!-- LEFT -->
+            <div class="left">
+                <h3>SKILLS</h3>
+                <ul>
+                    <li>Basic HTML and CSS</li>
+                    <li>Basic Programming</li>
+                    <li>Teamwork</li>
+                    <li>Time Management</li>
+                </ul>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="right">
+                <h3>EDUCATION</h3>
+                <p>
+                    <strong>Bachelor of Science in Information Technology</strong> <br>
+                    Second Year College Student
+                </p>
+
+                <h3>EXPERIENCE</h3>
+                <p>
+                    <strong>Student Projects</strong>
+                </p>
+                <ul>
+                    <li>Created simple websites using HTML and CSS</li>
+                    <li>Worked with group members for school projects</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
